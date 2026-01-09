@@ -1,0 +1,396 @@
+<!DOCTYPE html>
+<html lang="tl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Red Flag Alphabets - S Edition 2026</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Arial', sans-serif;
+            background: linear-gradient(135deg, #1a1a2e, #16213e);
+            color: #fff;
+            padding: 20px;
+            min-height: 100vh;
+        }
+        
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+        
+        h1 {
+            text-align: center;
+            margin-bottom: 30px;
+            color: #e94560;
+            text-shadow: 0 0 10px rgba(233, 69, 96, 0.7);
+        }
+        
+        .table-container {
+            overflow-x: auto;
+            border-radius: 10px;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+        }
+        
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            background: rgba(255, 255, 255, 0.05);
+            backdrop-filter: blur(10px);
+        }
+        
+        th, td {
+            padding: 15px;
+            text-align: left;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+        }
+        
+        th {
+            background-color: rgba(233, 69, 96, 0.3);
+            font-weight: bold;
+        }
+        
+        tr:hover {
+            background-color: rgba(255, 255, 255, 0.05);
+        }
+        
+        .red-flag-text {
+            cursor: pointer;
+            transition: all 0.3s ease;
+            display: inline-block;
+            padding: 5px 10px;
+            border-radius: 5px;
+        }
+        
+        .red-flag-text:hover {
+            background-color: rgba(233, 69, 96, 0.2);
+            transform: scale(1.05);
+        }
+        
+        .red-flag-image {
+            width: 80px;
+            height: 80px;
+            border-radius: 50%;
+            object-fit: cover;
+            animation: hueRotate 4s infinite alternate, glow 2s infinite alternate;
+            transition: all 2s ease;
+        }
+        
+        @keyframes hueRotate {
+            0% {
+                filter: hue-rotate(0deg) saturate(100%);
+            }
+            100% {
+                filter: hue-rotate(360deg) saturate(150%);
+            }
+        }
+        
+        @keyframes glow {
+            0% {
+                box-shadow: 0 0 5px rgba(233, 69, 96, 0.5);
+            }
+            50% {
+                box-shadow: 0 0 20px rgba(233, 69, 96, 0.8);
+            }
+            100% {
+                box-shadow: 0 0 5px rgba(233, 69, 96, 0.5);
+            }
+        }
+        
+        .controls {
+            margin: 20px 0;
+            text-align: center;
+        }
+        
+        .voice-selector {
+            padding: 10px 15px;
+            background: rgba(255, 255, 255, 0.1);
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            border-radius: 5px;
+            color: #fff;
+            margin: 0 10px;
+        }
+        
+        .speaking-indicator {
+            display: none;
+            margin-left: 10px;
+            color: #4caf50;
+        }
+        
+        .speaking {
+            display: inline-block;
+            animation: pulse 1s infinite;
+        }
+        
+        @keyframes pulse {
+            0% {
+                opacity: 1;
+            }
+            50% {
+                opacity: 0.5;
+            }
+            100% {
+                opacity: 1;
+            }
+        }
+        
+        @media (max-width: 768px) {
+            .red-flag-image {
+                width: 60px;
+                height: 60px;
+            }
+            
+            th, td {
+                padding: 10px;
+                font-size: 14px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Red Flag Alphabets - S Edition 2026</h1>
+        
+        <div class="controls">
+            <label for="voiceSelect">Piliin ang Boses:</label>
+            <select id="voiceSelect" class="voice-selector">
+                <option value="female">Babae</option>
+                <option value="male">Lalaki</option>
+                <option value="alternate">Magkakahalili</option>
+            </select>
+            <span id="speakingIndicator" class="speaking-indicator">Nagsasalita...</span>
+        </div>
+        
+        <div class="table-container">
+            <table>
+                <thead>
+                    <tr>
+                        <th>#</th>
+                        <th>Red Flag</th>
+                        <th>Image</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>1</td>
+                        <td class="red-flag-text" data-text="Self love">Self love</td>
+                        <td><img src="https://picsum.photos/seed/selflove/200/200.jpg" alt="Self love" class="red-flag-image"></td>
+                    </tr>
+                    <tr>
+                        <td>2</td>
+                        <td class="red-flag-text" data-text="Selosa">Selosa</td>
+                        <td><img src="https://picsum.photos/seed/selosa/200/200.jpg" alt="Selosa" class="red-flag-image"></td>
+                    </tr>
+                    <tr>
+                        <td>3</td>
+                        <td class="red-flag-text" data-text="Selosa kaya may third party yan">Selosa kaya may third party yan</td>
+                        <td><img src="https://picsum.photos/seed/thirdparty/200/200.jpg" alt="Selosa kaya may third party yan" class="red-flag-image"></td>
+                    </tr>
+                    <tr>
+                        <td>4</td>
+                        <td class="red-flag-text" data-text="Selosa kaya nag-away kami">Selosa kaya nag-away kami</td>
+                        <td><img src="https://picsum.photos/seed/nagaway/200/200.jpg" alt="Selosa kaya nag-away kami" class="red-flag-image"></td>
+                    </tr>
+                    <tr>
+                        <td>5</td>
+                        <td class="red-flag-text" data-text="Sya lang wala ng iba">Sya lang wala ng iba</td>
+                        <td><img src="https://picsum.photos/seed/syalang/200/200.jpg" alt="Sya lang wala ng iba" class="red-flag-image"></td>
+                    </tr>
+                    <tr>
+                        <td>6</td>
+                        <td class="red-flag-text" data-text="Sya na lang ba tao sa mundo">Sya na lang ba tao sa mundo</td>
+                        <td><img src="https://picsum.photos/seed/syanalang/200/200.jpg" alt="Sya na lang ba tao sa mundo" class="red-flag-image"></td>
+                    </tr>
+                    <tr>
+                        <td>7</td>
+                        <td class="red-flag-text" data-text="Sirang plaka">Sirang plaka</td>
+                        <td><img src="https://picsum.photos/seed/sirangplaka/200/200.jpg" alt="Sirang plaka" class="red-flag-image"></td>
+                    </tr>
+                    <tr>
+                        <td>8</td>
+                        <td class="red-flag-text" data-text="Sayang">Sayang</td>
+                        <td><img src="https://picsum.photos/seed/sayang/200/200.jpg" alt="Sayang" class="red-flag-image"></td>
+                    </tr>
+                    <tr>
+                        <td>9</td>
+                        <td class="red-flag-text" data-text="Sugat">Sugat</td>
+                        <td><img src="https://picsum.photos/seed/sugat/200/200.jpg" alt="Sugat" class="red-flag-image"></td>
+                    </tr>
+                    <tr>
+                        <td>10</td>
+                        <td class="red-flag-text" data-text="Sira love letters">Sira love letters</td>
+                        <td><img src="https://picsum.photos/seed/siraloveletters/200/200.jpg" alt="Sira love letters" class="red-flag-image"></td>
+                    </tr>
+                    <tr>
+                        <td>11</td>
+                        <td class="red-flag-text" data-text="Sunog">Sunog</td>
+                        <td><img src="https://picsum.photos/seed/sunog/200/200.jpg" alt="Sunog" class="red-flag-image"></td>
+                    </tr>
+                    <tr>
+                        <td>12</td>
+                        <td class="red-flag-text" data-text="Sabit">Sabit</td>
+                        <td><img src="https://picsum.photos/seed/sabit/200/200.jpg" alt="Sabit" class="red-flag-image"></td>
+                    </tr>
+                    <tr>
+                        <td>13</td>
+                        <td class="red-flag-text" data-text="Sira na tayo">Sira na tayo</td>
+                        <td><img src="https://picsum.photos/seed/siranatayo/200/200.jpg" alt="Sira na tayo" class="red-flag-image"></td>
+                    </tr>
+                    <tr>
+                        <td>14</td>
+                        <td class="red-flag-text" data-text="Sira">Sira</td>
+                        <td><img src="https://picsum.photos/seed/sira/200/200.jpg" alt="Sira" class="red-flag-image"></td>
+                    </tr>
+                    <tr>
+                        <td>15</td>
+                        <td class="red-flag-text" data-text="Susuko na">Susuko na</td>
+                        <td><img src="https://picsum.photos/seed/susukona/200/200.jpg" alt="Susuko na" class="red-flag-image"></td>
+                    </tr>
+                    <tr>
+                        <td>16</td>
+                        <td class="red-flag-text" data-text="Sarili mo lang">Sarili mo lang</td>
+                        <td><img src="https://picsum.photos/seed/sarili/200/200.jpg" alt="Sarili mo lang" class="red-flag-image"></td>
+                    </tr>
+                    <tr>
+                        <td>17</td>
+                        <td class="red-flag-text" data-text="Susugal kay ex">Susugal kay ex</td>
+                        <td><img src="https://picsum.photos/seed/susugal/200/200.jpg" alt="Susugal kay ex" class="red-flag-image"></td>
+                    </tr>
+                    <tr>
+                        <td>18</td>
+                        <td class="red-flag-text" data-text="Slave">Slave</td>
+                        <td><img src="https://picsum.photos/seed/slave/200/200.jpg" alt="Slave" class="red-flag-image"></td>
+                    </tr>
+                    <tr>
+                        <td>19</td>
+                        <td class="red-flag-text" data-text="Small but terrible">Small but terrible</td>
+                        <td><img src="https://picsum.photos/seed/smallbut/200/200.jpg" alt="Small but terrible" class="red-flag-image"></td>
+                    </tr>
+                    <tr>
+                        <td>20</td>
+                        <td class="red-flag-text" data-text="Snobbish">Snobbish</td>
+                        <td><img src="https://picsum.photos/seed/snobbish/200/200.jpg" alt="Snobbish" class="red-flag-image"></td>
+                    </tr>
+                    <tr>
+                        <td>21</td>
+                        <td class="red-flag-text" data-text="Sampal na regalo, spank">Sampal na regalo, spank</td>
+                        <td><img src="https://picsum.photos/seed/sampal/200/200.jpg" alt="Sampal na regalo, spank" class="red-flag-image"></td>
+                    </tr>
+                    <tr>
+                        <td>22</td>
+                        <td class="red-flag-text" data-text="Sakal kaya nasasaktan">Sakal kaya nasasaktan</td>
+                        <td><img src="https://picsum.photos/seed/sakal/200/200.jpg" alt="Sakal kaya nasasaktan" class="red-flag-image"></td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </div>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            const redFlagTexts = document.querySelectorAll('.red-flag-text');
+            const voiceSelect = document.getElementById('voiceSelect');
+            const speakingIndicator = document.getElementById('speakingIndicator');
+            let lastVoiceGender = 'female';
+            
+            // Check if speech synthesis is supported
+            if ('speechSynthesis' in window) {
+                // Load voices
+                let voices = [];
+                
+                function loadVoices() {
+                    voices = window.speechSynthesis.getVoices();
+                }
+                
+                // Load voices initially
+                loadVoices();
+                
+                // Chrome loads voices asynchronously
+                if (speechSynthesis.onvoiceschanged !== undefined) {
+                    speechSynthesis.onvoiceschanged = loadVoices;
+                }
+                
+                // Add click event to each red flag text
+                redFlagTexts.forEach(text => {
+                    text.addEventListener('click', function() {
+                        const textToSpeak = this.getAttribute('data-text');
+                        speakText(textToSpeak);
+                    });
+                });
+                
+                function speakText(text) {
+                    // Cancel any ongoing speech
+                    window.speechSynthesis.cancel();
+                    
+                    // Create a new utterance
+                    const utterance = new SpeechSynthesisUtterance(text);
+                    
+                    // Set language to Filipino
+                    utterance.lang = 'tl-PH';
+                    
+                    // Set voice based on selection
+                    const selectedVoice = voiceSelect.value;
+                    let voice;
+                    
+                    if (selectedVoice === 'alternate') {
+                        // Alternate between male and female voices
+                        const femaleVoices = voices.filter(v => v.name.includes('Female') || v.name.includes('female'));
+                        const maleVoices = voices.filter(v => v.name.includes('Male') || v.name.includes('male'));
+                        
+                        if (lastVoiceGender === 'female' && maleVoices.length > 0) {
+                            voice = maleVoices[0];
+                            lastVoiceGender = 'male';
+                        } else if (femaleVoices.length > 0) {
+                            voice = femaleVoices[0];
+                            lastVoiceGender = 'female';
+                        } else {
+                            // Fallback to any voice
+                            voice = voices[0];
+                        }
+                    } else if (selectedVoice === 'female') {
+                        const femaleVoices = voices.filter(v => v.name.includes('Female') || v.name.includes('female'));
+                        voice = femaleVoices.length > 0 ? femaleVoices[0] : voices[0];
+                    } else {
+                        const maleVoices = voices.filter(v => v.name.includes('Male') || v.name.includes('male'));
+                        voice = maleVoices.length > 0 ? maleVoices[0] : voices[0];
+                    }
+                    
+                    utterance.voice = voice;
+                    
+                    // Show speaking indicator
+                    speakingIndicator.classList.add('speaking');
+                    speakingIndicator.style.display = 'inline-block';
+                    
+                    // Handle speech events
+                    utterance.onend = function() {
+                        speakingIndicator.classList.remove('speaking');
+                        speakingIndicator.style.display = 'none';
+                    };
+                    
+                    utterance.onerror = function(event) {
+                        console.error('Speech synthesis error:', event);
+                        speakingIndicator.classList.remove('speaking');
+                        speakingIndicator.style.display = 'none';
+                    };
+                    
+                    // Speak the text
+                    window.speechSynthesis.speak(utterance);
+                }
+            } else {
+                console.error('Speech synthesis not supported');
+                // Fallback: Display an alert
+                redFlagTexts.forEach(text => {
+                    text.addEventListener('click', function() {
+                        alert('Text-to-speech is not supported in your browser. Text: ' + this.getAttribute('data-text'));
+                    });
+                });
+            }
+        });
+    </script>
+</body>
+</html>
